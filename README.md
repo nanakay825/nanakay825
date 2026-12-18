@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 📍 Accra, Ghana
 
 ### 🚀 Live Project
-**[NanaKay Barbershop Website](https://nanakay825.github.io/)**
+**[NanaKay Barbershop Website](https://nanakay825.github.io/NanaKay_Barbershop/)**
 
 ---
 
@@ -49,4 +49,4 @@ Here are some ideas to get you started:
 
 ### 📫 Connect
 - WhatsApp Booking via my barbershop site
-- Portfolio: https://nanakay825.github.io/NanaKay_Barbershop/
+- Portfolio: https://github.com/repos
